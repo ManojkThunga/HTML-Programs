@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+</head>
+<body>
+    <style>
+    body {
+        font-family: Arial;
+        background-color: mintcream;
+    }
+
+    h1 {
+        text-align: center;
+    }
+
+    form {
+        width: 400px;
+        margin: 30px auto;
+        padding: 25px;
+        border: 2px solid black;
+        background-color: aquamarine;
+        text-align: center;
+    }
+
+    input, select, textarea {
+        margin: 8px;
+        padding: 8px;
+    }
+</style>
+
+    <h1 align="center">Job Application Form</h1>
+    <hr>
+
+    <form>
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname" placeholder="Enter your full name" required>
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" placeholder="Enter your email" required>
+        <br><br>
+
+        <label>Mobile Number:</label><br>
+        <input type="tel" name="mobile" placeholder="Enter mobile number">
+        <br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="dob">
+        <br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <label>Job Role:</label><br>
+        <select name="jobrole">
+            <option value="">Select Job Role</option>
+            <option>Web Developer</option>
+            <option>Software Engineer</option>
+            <option>Cyber Security Analyst</option>
+            <option>Data Analyst</option>
+            <option>Cloud Engineer</option>
+        </select>
+        <br><br>
+
+        <label>Skills:</label><br>
+        <input type="checkbox" name="skills" value="HTML"> HTML
+        <input type="checkbox" name="skills" value="CSS"> CSS
+        <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+        <input type="checkbox" name="skills" value="Python"> Python
+        <input type="checkbox" name="skills" value="Java"> Java
+        <br><br>
+
+        <label>Upload CV:</label><br>
+        <input type="file" name="cv" accept=".pdf,.doc,.docx">
+        <br><br>
+
+        <label>Self Introduction:</label><br>
+        <textarea name="introduction" rows="5" cols="40"
+        placeholder="Write about yourself..."></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Reviews</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lavenderblush;
+        }
+
+        h1 {
+            text-align: center;
+            color: black;
+        }
+
+        form {
+            width: 450px;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: lightpink;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        input, select, textarea {
+            width: 95%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+        }
+
+        img {
+            width: 150px;
+            height: 200px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 align="center">Movie Review Form</h1>
+    <hr>
+
+    <form>
+
+        <label>Select Movie:</label><br>
+        <select name="movie" required>
+            <option value="">Select Movie</option>
+            <option>Ninnu Kori</option>
+            <option>Salaar</option>
+            <option>Sita Ramam</option>
+            <option>Jersey</option>
+        </select>
+
+        <br><br>
+
+        <label>Movie Image:</label><br>
+        <input type="file" name="image" accept="image/*">
+
+        <br><br>
+
+        <label>Movie Rating:</label><br>
+        <select name="rating">
+            <option>1 Star</option>
+            <option>2 Stars</option>
+            <option>3 Stars</option>
+            <option>4 Stars</option>
+            <option>5 Stars</option>
+        </select>
+
+        <br><br>
+
+        <label>Highlights:</label><br>
+        <textarea rows="4"
+        placeholder="Enter movie highlights"></textarea>
+
+        <br><br>
+
+        <label>Drawbacks:</label><br>
+        <textarea rows="4"
+        placeholder="Enter movie drawbacks"></textarea>
+
+        <br><br>
+
+        <label>Movie Watch Link:</label><br>
+        <input type="url"
+        placeholder="Enter movie link">
+
+        <br><br>
+
+        <label>Movie Trailer Link:</label><br>
+        <input type="url"
+        placeholder="Enter trailer link">
+
+        <br><br>
+
+        <center>
+            <button type="submit">Submit Review</button>
+            <button type="reset">Reset</button>
+        </center>
+
+    </form>
+
+</body>
+</html>

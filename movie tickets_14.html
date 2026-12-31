@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Ticket Booking</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: LightCyan;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        form {
+            width: 400px;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: mintcream;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        input, select {
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        #success {
+            text-align: center;
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Online Movie Ticket Booking</h1>
+
+    <form onsubmit="bookTicket(event)" id="bookingForm">
+
+        <label>Name:</label><br>
+        <input type="text" name="name"
+        placeholder="Enter your name" required>
+        <br><br>
+
+        <label>Mobile Number:</label><br>
+        <input type="tel" name="mobile"
+        placeholder="Enter mobile number"
+        pattern="[0-9]{10}" required>
+        <br><br>
+
+        <label>List of Movies:</label><br>
+        <select name="movie" required>
+            <option value="">Select Movie</option>
+            <option>Avatar</option>
+            <option>Pushpa 2</option>
+            <option>RRR</option>
+            <option>KGF</option>
+            <option>Devara</option>
+        </select>
+        <br><br>
+
+        <label>Show Time:</label><br>
+        <input type="checkbox" name="time" value="10 AM"> 10 AM
+        <input type="checkbox" name="time" value="2 PM"> 2 PM
+        <input type="checkbox" name="time" value="6 PM"> 6 PM
+        <input type="checkbox" name="time" value="9 PM"> 9 PM
+        <br><br>
+
+        <label>Seat Preference:</label><br>
+        <select name="seat" required>
+            <option value="">Select Seat</option>
+            <option>Normal</option>
+            <option>Premium</option>
+            <option>Recliner</option>
+        </select>
+        <br><br>
+
+        <label>Select Movie Date:</label><br>
+        <input type="date" name="date" required>
+        <br><br>
+
+        <label>Number of Tickets:</label><br>
+        <select name="tickets" required>
+            <option value="">Select Tickets</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+        </select>
+        <br><br>
+
+        <div style="text-align:center;">
+            <button type="submit">Submit</button>
+            <button type="reset" onclick="resetMessage()">Reset</button>
+        </div>
+
+        <p id="success"></p>
+
+    </form>
+
+</body>
+</html>
